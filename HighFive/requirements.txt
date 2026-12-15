@@ -1,0 +1,11 @@
+flask
+psycopg2-binary
+pdfkit
+python-dotenv
+flask-compress
+flask-socketio
+gunicorn
+eventlet
+redis
+rq
+playwright
